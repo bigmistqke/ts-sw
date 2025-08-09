@@ -1,0 +1,21 @@
+.app {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  height: 100vh;
+}
+
+.editor,
+.preview {
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.row {
+  display: flex;
+  align-items: flex-start;
+}
+
+iframe {
+  width: 100%;
+  height: 100%;
+}
